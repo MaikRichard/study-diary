@@ -1,0 +1,12 @@
+.venv/
+.idea/
+__pycache__/
+*.pyc
+.env
+Texte.py
+Projeto_01_Diario_de_Estudos_Controle_de_Progresso.md
+data/
+backups/
+*.db
+*.sqlite
+*.sqlite3
